@@ -1,4 +1,4 @@
-"""Instructor examples plus focused checks of the learning contract."""
+"""Tests for fitting, predictions and array shapes."""
 import os
 import sys
 
@@ -11,7 +11,7 @@ from linear_regression import MyOwnLinearRegression
 
 
 def test_linear_regression_on_random_data():
-    # Original instructor fixture and acceptance thresholds.
+    # Course example: y = 3*x + 2 + noise.
     np.random.seed(42)
     X = np.random.rand(100, 1) * 10
     true_weight = 3.0
